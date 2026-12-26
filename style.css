@@ -1,0 +1,27 @@
+/* Targets the entire page */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Targets all <h1> tags */
+h1 {
+  font-size: 2rem;
+  color: #111827;
+}
+
+/* Targets elements with class="highlight" */
+.highlight {
+  background-color: #fef08a;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Targets the single element with id="main-banner" */
+#main-banner {
+  border-bottom: 2px solid #e5e7eb;
+}
